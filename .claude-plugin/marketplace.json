@@ -1,6 +1,7 @@
 {
   "renames": {
-    "legal-loop": "axla-legal"
+    "legal-loop": "axla-legal",
+    "axla-legal": "axla-legal-loop"
   },
   "name": "axla-inc-plugins",
   "owner": {
@@ -12,8 +13,8 @@
   },
   "plugins": [
     {
-      "name": "axla-legal",
-      "source": "./plugins/axla-legal",
+      "name": "axla-legal-loop",
+      "source": "./plugins/axla-legal-loop",
       "category": "legal",
       "keywords": [
         "legal",
