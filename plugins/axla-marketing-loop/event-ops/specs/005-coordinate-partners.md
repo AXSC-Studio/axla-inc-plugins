@@ -24,7 +24,7 @@
 - [x] 会場の確定で G2 の記録が付く（`test_confirming_the_venue_records_g2`）。返事待ちの超過を数える（`test_overdue_replies_are_counted`）
 
 ## 2. Plan 外部設計
-- `/axla-marketing:coordinate-partners`（スレッド ID・相手番号・「offline」のどれでも始められる）。
+- `/axla-marketing-loop:coordinate-partners`（スレッド ID・相手番号・「offline」のどれでも始められる）。
 
 ## 3. Plan 内部設計・単体テスト条件
 - `tests/update_partners/`：送った→返事→確定 の状態の進み方と、規定日数を超えた返事待ちの検出。

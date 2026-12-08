@@ -8,7 +8,7 @@
 - 秘密の語の一覧：環境変数 NEUTRAL_DENYLIST（1行1語。GitHub の Secrets に置く。語そのものは出力しない）
 
 使い方
-  python3 check_neutral.py plugins/axla-marketing/event-ops
+  python3 check_neutral.py plugins/axla-marketing-loop/event-ops
 """
 import os
 import re

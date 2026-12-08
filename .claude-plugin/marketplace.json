@@ -1,7 +1,8 @@
 {
   "renames": {
     "legal-loop": "axla-legal",
-    "axla-legal": "axla-legal-loop"
+    "axla-legal": "axla-legal-loop",
+    "axla-marketing": "axla-marketing-loop"
   },
   "name": "axla-inc-plugins",
   "owner": {
@@ -23,9 +24,9 @@
       ]
     },
     {
-      "name": "axla-marketing",
-      "source": "./plugins/axla-marketing",
-      "description": "Marketing desk: turn a solo Google Meet into a draft article (meeting-to-article), and run an in-person event you host (event-ops, specs only)",
+      "name": "axla-marketing-loop",
+      "source": "./plugins/axla-marketing-loop",
+      "description": "Marketing desk: turn a solo Google Meet into a draft article (meeting-to-article), and run an in-person event you host (event-ops)",
       "category": "marketing",
       "keywords": [
         "marketing",

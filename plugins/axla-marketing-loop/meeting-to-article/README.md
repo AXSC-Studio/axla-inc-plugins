@@ -1,4 +1,4 @@
-# meeting-to-article（Axla Marketing の機能）
+# meeting-to-article（Axla Marketing Loop の機能）
 
 **English** | [日本語](#日本語)
 

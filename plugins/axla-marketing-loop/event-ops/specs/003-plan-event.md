@@ -24,7 +24,7 @@
 - [x] 3周で終わらなければ、Stop hook が G1 に上げて止まる（`test_stop_escalates_to_g1_after_max_rounds`。本物の Claude Code でも 2026-11-23 に確認：3回戻して4回目に G1）
 
 ## 2. Plan 外部設計
-- `/axla-marketing:plan-event`（新規・呼び直し・adopt を自分で見分ける）。
+- `/axla-marketing-loop:plan-event`（新規・呼び直し・adopt を自分で見分ける）。
 - 内側のループはコードが回して止める：`checklist.py start` で始めると、Stop hook（`hooks/stop_guard.py`）が、checklist に未達があるあいだ Claude を終わらせない（1回戻すたびに1周）。`max_rounds`（初期値 3）に届いたら G1 に上げて止める。全部達成なら止めてよい。
 - 終わり方は3つ（達成・人へ・予算切れ）。どれも `runs.jsonl` に1行。
 

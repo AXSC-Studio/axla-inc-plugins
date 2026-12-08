@@ -1,5 +1,5 @@
 name: event-ops の学び（件数だけ）
-description: event-ops（axla-marketing）を使った外側のループの学びを、件数だけで本体へ戻す（spec 009）
+description: event-ops（axla-marketing-loop）を使った外側のループの学びを、件数だけで本体へ戻す（spec 009）
 title: "event-ops learning: "
 labels: ["event-ops", "learning"]
 body:

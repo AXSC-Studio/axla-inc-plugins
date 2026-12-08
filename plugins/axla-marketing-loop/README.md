@@ -1,4 +1,4 @@
-# Axla Marketing (`axla-marketing`)
+# Axla Marketing Loop (`axla-marketing-loop`)
 
 **English** | [日本語](#日本語)
 
@@ -6,11 +6,11 @@ Axla's marketing desk as a Claude Code plugin. Install it once and you get every
 
 | Feature | Skills | What it does | Status |
 |---|---|---|---|
-| [meeting-to-article](meeting-to-article/) | `/axla-marketing:meeting-to-article` | Turns the notes of a solo Google Meet into a draft article and an eye-catch image | Working |
-| [event-ops](event-ops/) | `/axla-marketing:plan-event` and three more | Runs an in-person event you host: launch, back-and-forth with venue and sponsors, the day, follow-up, and learning for the next one | plan-event + coordinate-partners (specs 002–005) |
+| [meeting-to-article](meeting-to-article/) | `/axla-marketing-loop:meeting-to-article` | Turns the notes of a solo Google Meet into a draft article and an eye-catch image | Working |
+| [event-ops](event-ops/) | `/axla-marketing-loop:plan-event` and three more | Runs an in-person event you host: launch, back-and-forth with venue and sponsors, the day, follow-up, and learning for the next one | Four skills (specs 002–009) |
 
 ```
-axla-marketing/
+axla-marketing-loop/
 ├── .claude-plugin/plugin.json   ← one manifest for the department
 ├── meeting-to-article/          ← feature: skills/ specs/ scripts/ prompts/
 └── event-ops/                   ← feature: skills/ specs/ scripts/ prompts/ hooks/
@@ -19,7 +19,7 @@ axla-marketing/
 ## Install
 ```
 /plugin marketplace add AXSC-Studio/axla-inc-plugins
-/plugin install axla-marketing@axla-inc-plugins
+/plugin install axla-marketing-loop@axla-inc-plugins
 ```
 
 ## Where your data lives
@@ -36,13 +36,13 @@ Axla のマーケティング部署を、Claude Code のプラグインにした
 
 | 機能 | スキル | 何をするか | 状態 |
 |---|---|---|---|
-| [meeting-to-article](meeting-to-article/) | `/axla-marketing:meeting-to-article` | 一人で話した Google Meet のメモを、記事の下書きとアイキャッチにする | 使える |
-| [event-ops](event-ops/) | `/axla-marketing:plan-event` ほか3つ | 自分で会場を借りて開くイベントを、立ち上げ・会場やスポンサーとのやりとり・当日・お礼・次回への学びまで回す | plan-event と coordinate-partners（spec 002〜005） |
+| [meeting-to-article](meeting-to-article/) | `/axla-marketing-loop:meeting-to-article` | 一人で話した Google Meet のメモを、記事の下書きとアイキャッチにする | 使える |
+| [event-ops](event-ops/) | `/axla-marketing-loop:plan-event` ほか3つ | 自分で会場を借りて開くイベントを、立ち上げ・会場やスポンサーとのやりとり・当日・お礼・次回への学びまで回す | スキル4つ（spec 002〜009） |
 
 ### 入れ方
 ```
 /plugin marketplace add AXSC-Studio/axla-inc-plugins
-/plugin install axla-marketing@axla-inc-plugins
+/plugin install axla-marketing-loop@axla-inc-plugins
 ```
 
 ### データの置き場所

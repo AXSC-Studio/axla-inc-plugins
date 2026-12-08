@@ -1,8 +1,8 @@
 # 001 · define event loop（イベントを回す三層のループ）
 
-> 自分で会場を借りて開く数十人のイベントを、「立ち上げ（告知と資料一式）→ 相手とのやりとり（送る・直す・開催・お礼）→ 次回への学び」まで回すループの全体の決まり。event-ops は axla-marketing の機能の1つ（`plugins/axla-marketing/event-ops/`）。配るのはループの7つ道具の部品・ひな形・差し込み口で、ループそのものは使う人の環境で組み上がって回る
+> 自分で会場を借りて開く数十人のイベントを、「立ち上げ（告知と資料一式）→ 相手とのやりとり（送る・直す・開催・お礼）→ 次回への学び」まで回すループの全体の決まり。event-ops は axla-marketing-loop の機能の1つ（`plugins/axla-marketing-loop/event-ops/`）。配るのはループの7つ道具の部品・ひな形・差し込み口で、ループそのものは使う人の環境で組み上がって回る
 
-**実装**: `plugins/axla-marketing/event-ops/` 全体（specs/002〜009 がこの決まりの部品）。呼び方は `/axla-marketing:<スキル名>`
+**実装**: `plugins/axla-marketing-loop/event-ops/` 全体（specs/002〜009 がこの決まりの部品）。呼び方は `/axla-marketing-loop:<スキル名>`
 **起源**: 最初の実例（定員 48 の有料会場イベント）と、2026-11-23 の設計ディベート3回（4案＋反論2人／4案＋反論8人＋認識の反証／世界のベンチマーク4観点＋告知サービスの裏取り＋最終案の反証2人）
 **ステータス**: L2（spec 002〜009 を実装・テスト済み。Human Judge のマージ待ち）
 
@@ -71,7 +71,7 @@
 
 | 置き場 | 中身 | 書き手 |
 |---|---|---|
-| axla-marketing の `event-ops/` | specs・skills・prompts・scripts・hooks・ひな形・adapters | 作り手（PR） |
+| axla-marketing-loop の `event-ops/` | specs・skills・prompts・scripts・hooks・ひな形・adapters | 作り手（PR） |
 | 使う人の git `loop/marketing/event-ops/` | `EVENTS.md`・`templates/`（人がマージ）、`config.json`（人）、`register.csv`・`partners.csv`・`runs.jsonl`（スクリプトだけ。実名なし） | 人・スクリプト |
 | 使う人の git の外 `loop/marketing/event-ops/events/<ID>/` | `event-log.md`・`plan.md`・`checklist.json`・`sent/`・`approvals/`・`names.local` | スキル・スクリプト |
 | 外部 | 告知サービス・メール・資料の置き場・CRM・仮説の線の文書（`lines_source`） | 人（ループは読むだけ。書くのは承認の後） |
@@ -130,7 +130,7 @@
 3. 005 coordinate-partners・006 watch-partner-replies
 4. 007 measure-event・008 review-event
 5. 009 report-learnings（最初の版（axla-marketing 0.3.0）は Issue のテンプレートだけ）
-6. 最初のスキルを作ったとき、axla-marketing の `plugin.json` の `skills` に `./event-ops/skills` を足す（無い場所を書くと読み込みが失敗するため、spec だけの間は書かない）。版を上げる
+6. 最初のスキルを作ったとき、axla-marketing-loop の `plugin.json` の `skills` に `./event-ops/skills` を足す（無い場所を書くと読み込みが失敗するため、spec だけの間は書かない）。版を上げる
 7. `plugin eval` のケース
 
 ## Non-goals（最初の版）

@@ -70,5 +70,5 @@ loop/marketing/event-ops/events/
 ## テスト
 
 ```bash
-python3 -m unittest discover -s plugins/axla-marketing/event-ops/tests -v
+python3 -m unittest discover -s plugins/axla-marketing-loop/event-ops/tests -v
 ```

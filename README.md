@@ -7,7 +7,7 @@ Claude Code plugins that Axla Inc. builds and uses to run an AI-native company. 
 | Plugin | Display name | Department | Skill | What it does |
 |---|---|---|---|---|
 | [axla-legal-loop](plugins/axla-legal-loop/) | Axla Legal Loop | Back office | `/axla-legal-loop:loop` | Redlines a contract you received with tracked changes and comments, and runs the back-and-forth until signature |
-| [axla-marketing](plugins/axla-marketing/) | Axla Marketing | Marketing | `/axla-marketing:meeting-to-article`<br>`/axla-marketing:plan-event` (specs only) | Turns the notes of a solo Google Meet into a draft article. Runs an in-person event you host (event-ops, specs only) |
+| [axla-marketing-loop](plugins/axla-marketing-loop/) | Axla Marketing Loop | Marketing | `/axla-marketing-loop:meeting-to-article`<br>`/axla-marketing-loop:plan-event` and three more | Turns the notes of a solo Google Meet into a draft article. Runs an in-person event you host (event-ops) |
 
 ## Install
 
@@ -17,10 +17,10 @@ Claude Code plugins that Axla Inc. builds and uses to run an AI-native company. 
 ```
 
 ## Naming rules
-1. **One plugin = one department.** Names are `axla-` + department; add `-loop` to show in the name that it is a loop tool (`axla-legal-loop`). Plain words alone are held for review in the directory and clash easily with other companies' plugins. The display name goes in `displayName` (for example "Axla Legal Loop").
-- **Inside a plugin, use the [standard plugin layout](https://code.claude.com/docs/en/plugins/create).** Put `skills/` and `hooks/hooks.json` directly under the plugin folder. Add a new feature of the same department as a skill; another department's work goes in a separate plugin. `axla-marketing` still uses feature folders, listed in its `plugin.json`.
+1. **One plugin = one department.** Names are `axla-` + department; add `-loop` to show in the name that it is a loop tool (`axla-legal-loop`, `axla-marketing-loop`). Plain words alone are held for review in the directory and clash easily with other companies' plugins. The display name goes in `displayName` (for example "Axla Legal Loop").
+- **Inside a plugin, use the [standard plugin layout](https://code.claude.com/docs/en/plugins/create).** Put `skills/` and `hooks/hooks.json` directly under the plugin folder. Add a new feature of the same department as a skill; another department's work goes in a separate plugin. `axla-marketing-loop` still uses feature folders, listed in its `plugin.json`.
 2. **One skill = one job.** Names are verb-noun or input-to-output (`redline-contract`, `meeting-to-article`). No "loop" and no department name in skill names.
-3. **Change a published name only for a clear reason.** `category` in `marketplace.json` is the department name in lowercase (`legal`, `marketing`). The sidebar section (for example Legal → Back office) is shown by `keywords` and the Department column in the table above. Old names are mapped in `renames` (`legal-loop` → `axla-legal` → `axla-legal-loop`).
+3. **Change a published name only for a clear reason.** `category` in `marketplace.json` is the department name in lowercase (`legal`, `marketing`). The sidebar section (for example Legal → Back office) is shown by `keywords` and the Department column in the table above. Old names are mapped in `renames` (`legal-loop` → `axla-legal` → `axla-legal-loop`; `axla-marketing` → `axla-marketing-loop`).
 
 ## Where your data lives
 Plugins contain tools only. Each company's own data (its rules `LEGAL.md`, its ledger `register.csv`, per-contract records) lives in the using repository under `loop/<name>/`. Contract text never goes into a plugin or into git.
@@ -50,7 +50,7 @@ Axla Inc. が「AI ネイティブカンパニー」を回すために作って�
 | プラグイン | 表示名 | 部署 | スキル | 何をするか |
 |---|---|---|---|---|
 | [axla-legal-loop](plugins/axla-legal-loop/) | Axla Legal Loop | Back office | `/axla-legal-loop:loop` | 相手から届いた契約書に、変更履歴とコメントで修正案を入れ、署名まで往復を回す |
-| [axla-marketing](plugins/axla-marketing/) | Axla Marketing | Marketing | `/axla-marketing:meeting-to-article`<br>`/axla-marketing:plan-event`（spec のみ） | 一人で話した Google Meet のメモを、記事の下書きにする。自分で開くイベントを回す（event-ops、spec のみ） |
+| [axla-marketing-loop](plugins/axla-marketing-loop/) | Axla Marketing Loop | Marketing | `/axla-marketing-loop:meeting-to-article`<br>`/axla-marketing-loop:plan-event` ほか3つ | 一人で話した Google Meet のメモを、記事の下書きにする。自分で開くイベントを回す（event-ops） |
 
 ### 入れ方
 
@@ -60,10 +60,10 @@ Axla Inc. が「AI ネイティブカンパニー」を回すために作って�
 ```
 
 ### 名前の決まり
-1. **プラグイン＝部署。** 名前は `axla-` ＋部署名。ループを回す道具だと名前で示すときは、`-loop` を付ける（`axla-legal-loop`）。ありふれた言葉だけの名前は、ディレクトリの審査に回り、ほかの会社の名前ともぶつかりやすいため。表示名は `displayName` で付ける（例「Axla Legal Loop」）。
-- **プラグインの中は、[公式の標準の形](https://code.claude.com/docs/en/plugins/create)にする。** `skills/` と `hooks/hooks.json` は、プラグインのフォルダのすぐ下に置く。同じ部署の新しい機能はスキルとして足し、別の部署の仕事は別のプラグインにする。`axla-marketing` は、今は機能ごとのフォルダのまま（`plugin.json` に場所を書いている）。
+1. **プラグイン＝部署。** 名前は `axla-` ＋部署名。ループを回す道具だと名前で示すときは、`-loop` を付ける（`axla-legal-loop`、`axla-marketing-loop`）。ありふれた言葉だけの名前は、ディレクトリの審査に回り、ほかの会社の名前ともぶつかりやすいため。表示名は `displayName` で付ける（例「Axla Legal Loop」）。
+- **プラグインの中は、[公式の標準の形](https://code.claude.com/docs/en/plugins/create)にする。** `skills/` と `hooks/hooks.json` は、プラグインのフォルダのすぐ下に置く。同じ部署の新しい機能はスキルとして足し、別の部署の仕事は別のプラグインにする。`axla-marketing-loop` は、今は機能ごとのフォルダのまま（`plugin.json` に場所を書いている）。
 2. **スキル＝仕事1つ。** 名前は「動詞-名詞」か「入力-to-出力」（`redline-contract`、`meeting-to-article`）。`loop` という語や部署名は、スキル名に入れない。
-3. **一度公開した名前は、はっきりした理由があるときだけ変える。** `marketplace.json` の `category` は、部署名の小文字（`legal`・`marketing`）にそろえる。サイドバーの区分（例：Legal → Back office）は、`keywords` と上の表の「部署」の列で表す。旧名からの移り先は `renames` に書く（`legal-loop` → `axla-legal` → `axla-legal-loop`）。
+3. **一度公開した名前は、はっきりした理由があるときだけ変える。** `marketplace.json` の `category` は、部署名の小文字（`legal`・`marketing`）にそろえる。サイドバーの区分（例：Legal → Back office）は、`keywords` と上の表の「部署」の列で表す。旧名からの移り先は `renames` に書く（`legal-loop` → `axla-legal` → `axla-legal-loop`、`axla-marketing` → `axla-marketing-loop`）。
 
 ### データの置き場所
 プラグインには道具だけを入れます。会社ごとのデータ（決まりの `LEGAL.md`・台帳の `register.csv`・契約ごとの記録）は、使う側のリポジトリの `loop/<名前>/` に置きます。契約書の本文は、プラグインにも git にも入れません。
