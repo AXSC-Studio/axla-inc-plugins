@@ -11,6 +11,9 @@ Versions follow [Semantic Versioning](https://semver.org/). Every version bump a
 - One real contract has gone through the whole loop to Signed and the outer loop (tracking issue #31, step 6).
 - The listing information, privacy policy and icon are in place (#18, #23, #24).
 
+## 0.20.1
+- The install steps default to `--scope user` (every project on this Mac), with the terminal `claude plugin` commands. `--scope project` is shown as the option for sharing through one repository.
+
 ## 0.20.0
 - Renamed from `axla-legal` to `axla-legal-loop` (display name "Axla Legal Loop"), so the name says it runs a loop. Commands are now `/axla-legal-loop:…`. The marketplace maps the old name in `renames`, and old changes JSON files are still read.
 - If you installed `axla-legal`: run `claude plugin marketplace update axla-inc-plugins`, then `claude plugin install axla-legal-loop@axla-inc-plugins` with the same `--scope` as before (for project scope, run it inside that repository), and open a new session. Do no contract work until `claude plugin list` shows `axla-legal-loop` enabled: the guard hooks do not run before that. Rewrite `/axla-legal:…` by hand in your own notes and scheduled tasks.
@@ -92,6 +95,9 @@ Versions follow [Semantic Versioning](https://semver.org/). Every version bump a
 - `main` で CI が緑（テスト・`claude plugin validate --strict`・リポジトリの検査）。
 - 本物の契約1件が、署名（Signed）と外側のループまで、ループを1周した（まとめの #31 の6番目）。
 - 掲載の情報・プライバシーポリシー・アイコンがそろっている（#18・#23・#24）。
+
+## 0.20.1
+- 入れ方の既定を `--scope user`（この Mac の全部のプロジェクト）にし、ターミナルの `claude plugin` コマンドで書いた。1つのリポジトリで共有するときの `--scope project` は、別の選択肢として添えた。
 
 ## 0.20.0
 - 名前を `axla-legal` から `axla-legal-loop`（表示名「Axla Legal Loop」）に変えた。ループを回す道具だと名前で分かるようにするため。呼び方は `/axla-legal-loop:…` になる。旧名はマーケットプレイスの `renames` で移し、旧い形式名の changes JSON も読める。
